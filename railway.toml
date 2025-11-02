@@ -1,0 +1,9 @@
+[build]
+builder = "maven"
+
+[deploy]
+startCommand = "java -jar target/auto-parking-0.0.1-SNAPSHOT.jar"
+
+[environments.production.variables]
+PORT = "8080"
+JAVA_OPTS = "-Xmx512m -Xms256m"

@@ -1,0 +1,10 @@
+com/parking/model/ParkingSpot$SpotType.class
+com/parking/model/Customer$VehicleType.class
+com/parking/service/ParkingAllocationService$1.class
+com/parking/service/ParkingAllocationService.class
+com/parking/model/Customer$CustomerType.class
+com/parking/model/Customer.class
+com/parking/model/ParkingSpot.class
+com/parking/controller/ParkingController.class
+com/parking/AutoParkingApplication.class
+com/parking/repository/ParkingSpotRepository.class

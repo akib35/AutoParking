@@ -1,0 +1,6 @@
+/home/akib/Documents/AutoParking/src/main/java/com/parking/model/ParkingSpot.java
+/home/akib/Documents/AutoParking/src/main/java/com/parking/model/Customer.java
+/home/akib/Documents/AutoParking/src/main/java/com/parking/controller/ParkingController.java
+/home/akib/Documents/AutoParking/src/main/java/com/parking/repository/ParkingSpotRepository.java
+/home/akib/Documents/AutoParking/src/main/java/com/parking/AutoParkingApplication.java
+/home/akib/Documents/AutoParking/src/main/java/com/parking/service/ParkingAllocationService.java
